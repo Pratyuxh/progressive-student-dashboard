@@ -1,0 +1,12 @@
+course,lesson,order,completed_at,time_spent_seconds
+Algorithms,Complexity basics,0,2026-04-12T05:25:07.000Z,1400
+Algorithms,Sorting,1,,600
+Algorithms,Graph BFS,2,,0
+Algorithms,Dynamic programming intro,3,,0
+Data & SQL,SELECT & filters,0,2026-04-24T05:25:07.000Z,900
+Data & SQL,JOINs,1,2026-04-27T05:25:07.000Z,1100
+Data & SQL,Aggregations,2,,0
+Web Foundations,Semantic HTML,0,2026-04-20T05:25:07.000Z,1200
+Web Foundations,CSS Layout,1,2026-04-22T05:25:07.000Z,1500
+Web Foundations,JavaScript DOM,2,,400
+Web Foundations,Fetch & APIs,3,,0
